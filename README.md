@@ -1,10 +1,8 @@
 # 2.0-Archives
 ## Archive Notice
-To run .swf files, you will need the Adobe Flash Projector.
+To run .swf files, you will need Clean Flash Player.
 
-You'll want to go here: https://web.archive.org/web/20220401020702/https://www.adobe.com/support/flashplayer/debug_downloads.html to get that for whatever operating system you're using. 
-
-Mac OS is labeled as "Macintosh".
+You'll want to go here: https://gitlab.com/cleanflash/installer/-/releases to get that for whatever operating system you're using. 
 
 To run .image files, you can use squeakjs: https://squeak.js.org/run/ or use the 1.0/1.1/1.2/1.3/1.4 application.
 
